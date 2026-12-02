@@ -1,8 +1,6 @@
 # Prompt 1 — Analyse d'une vidéo IA virale
 
-**Usage :** colle ce prompt dans Claude (ou un autre LLM multimodal), puis donne la vidéo : fichier vidéo, captures d'écran image par image, transcription, ou à défaut une description précise
-
-* les stats (vues, likes, commentaires, partages, date, nb d'abonnés du compte). Le résultat se range dans `analyses/AAAA-MM-JJ_nom-court.md`.
+**Usage :** colle ce prompt dans Claude (ou un autre LLM multimodal), puis donne la vidéo : fichier vidéo, captures d'écran image par image, transcription, ou à défaut une description précise + les stats (vues, likes, commentaires, partages, date, nb d'abonnés du compte). Le résultat se range dans `analyses/AAAA-MM-JJ_nom-court.md`.
 
 **Astuce :** colle aussi [`catalogue-formats.md`](../catalogue-formats.md) pour que le modèle classe la vidéo avec les mêmes définitions de formats.
 
