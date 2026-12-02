@@ -12,5 +12,5 @@ Bibliothèque de prompts et de fiches pour produire des vidéos courtes génér�
 
 ## Flux de travail
 
-1. **Analyser** une vidéo de référence → fiche dans `analyses/` (prompt 1, à ajouter).
+1. **Analyser** une vidéo de référence : [`prompts/01-analyse-video-virale.md`](prompts/01-analyse-video-virale.md) + la vidéo et ses stats → fiche dans `analyses/`.
 2. **Créer** une nouvelle vidéo : [`prompts/02-plan-creation-video.md`](prompts/02-plan-creation-video.md) + une ou plusieurs fiches d'analyse → plan dans `productions/`.
