@@ -20,6 +20,8 @@ Une vidéo peut cumuler deux formats (ex. *bodycam + soap animal*). On note alor
 | « What if » | Texte « Et si… » + monde alternatif | Curiosité + escalade visuelle | 20–60 s | 3 |
 | ASMR impossible | Gros plan, découpe/écrasement d'une matière impossible | Satisfaction sensorielle | 10–30 s | 2 |
 | Interview | Micro-trottoir ou plateau, interviewé improbable | Réponses décalées + catchphrase | 15–45 s | 3 |
+| Conte de ville en voix off | « Dans cette ville… », narrateur unique à la 1re personne | Arc complet (échec → triomphe) + gags réguliers | 90–145 s | 3 |
+| Récit POV à suspense en épisodes | « Partie 1 », caméra subjective ou « tu », fin sur un cliffhanger | Tension croissante + cliffhanger → abonnement | 60–105 s | 2–4 |
 | Autre | Ne rentre dans aucune case | À décrire | — | — |
 
 ---
@@ -214,7 +216,56 @@ Une vidéo peut cumuler deux formats (ex. *bodycam + soap animal*). On note alor
 
 ---
 
-## 10. Autre
+## 10. Conte de ville en voix off
+
+**Ce que c'est :** une histoire complète racontée par un narrateur unique, à la 1re personne, qui commence par une phrase-moule du type « Dans cette ville, tout le monde [fait X] sauf moi » ou « Cette ville : une fois par an, [rituel] ». Adaptation française de la tendance anglophone *In This Town…*. Deux variantes : **comique** (le héros à contre-courant qui triomphe) et **conte cruel / énigme** (un rituel mortel déjoué par la ruse).
+
+**Signes de reconnaissance**
+- Phrase d'ouverture « Dans cette ville… » / « Cette ville… »
+- Une seule voix off, souvent de synthèse, débit régulier
+- Ville ou village stylisé récurrent, foule de personnages
+- Sous-titres incrustés, souvent mot par mot
+
+**Ce qui le fait marcher :** un vrai arc narratif en 1 min 30–2 min 30 (héros faible → échec → rebond → triomphe), un gag ou une révélation toutes les 5–8 s, une chute qui retourne la phrase d'ouverture. Variante énigme : le spectateur cherche la solution jusqu'au bout.
+
+**Structure type :** phrase-moule → règles ou contexte de la ville → héros à contre-courant → entraînement ou préparation (escalade) → échec ou épreuve → solution ou triomphe → réplique finale qui retourne l'ouverture.
+
+**Style de prompt :** `stylized 3D diorama town at night, cute original toy-like characters (felt / clay / wooden), warm festive lights, shallow depth of field, consistent character design, 9:16 vertical`
+
+**Variables à changer :** ce que fait toute la ville, l'objectif minuscule ou le rituel, la compétence du héros, la faille logique, l'épilogue.
+
+**Pièges :** les vidéos de référence utilisent le style d'avatar Roblox (marque protégée). Prendre un style original (feutrine, pâte à modeler, bois, livre de contes 2D). Durée longue : nombreux plans à générer en IA, viser 60–90 s.
+
+**Analyses :** [`2026-12-02_dans-cette-ville-emballeur-burger.md`](analyses/2026-12-02_dans-cette-ville-emballeur-burger.md), [`2026-12-02_monstre-jeu-miroir.md`](analyses/2026-12-02_monstre-jeu-miroir.md)
+
+---
+
+## 11. Récit POV à suspense en épisodes
+
+**Ce que c'est :** une histoire à suspense vécue de l'intérieur, soit en caméra subjective (on est un personnage), soit racontée à la 2e personne (« tu »), découpée en **« Partie 1, 2, 3… »** et coupée à chaque fois au pic de tension. Souvent combiné avec le « what if » (« Et si tu voyais… »).
+
+**Signes de reconnaissance**
+- Étiquette « PARTIE 1 » à l'écran et dans la légende
+- Grand titre en haut de l'écran (lettres épaisses, mots-clés en rouge)
+- Caméra subjective ou narration « tu… »
+- Animation simple : 3D cartoon à contours noirs ou 2D vectorielle plate
+- Fin : « la suite dans la partie 2, abonne-toi »
+
+**Ce qui le fait marcher :** immersion (le spectateur est le héros), tension qui monte par paliers, révélations de règles ou twist (imposteur, coût caché), et un cliffhanger qui envoie vers le profil. Très bon convertisseur de vues en abonnés.
+
+**Structure type :** prémisse ou alerte → découverte des règles → 1re action → twist (coût caché, imposteur) → coup émotionnel sur un proche → menace qui grandit → cliffhanger « partie 2 ».
+
+**Style de prompt :** `flat 2D vector animation, simple original characters with round heads and big white eyes, bold outlines, limited color palette, glowing red UI counters, 9:16 vertical` ou `toon-shaded 3D, thick black outlines, first-person POV camera, 9:16 vertical`
+
+**Variables à changer :** le pouvoir ou la menace, le lieu clos, le proche en danger, la preuve de l'imposture, le coût caché.
+
+**Pièges :** ne pas mettre en scène d'attaques dans des écoles ni de violences rappelant des faits réels (sanctions des plateformes, public mineur). Préférer des lieux fictifs et des menaces fantastiques. Poser la question aux commentaires **dans** la vidéo, pas seulement dans la légende. Épingler le lien vers la partie suivante.
+
+**Analyses :** [`2026-12-02_confinement-partie-1.md`](analyses/2026-12-02_confinement-partie-1.md), [`2026-12-02_le-chiffre-partie-1.md`](analyses/2026-12-02_le-chiffre-partie-1.md)
+
+---
+
+## 12. Autre
 
 Si la vidéo ne rentre dans aucune case, la décrire en une ligne selon le même schéma : **reconnaissable à… / mécanique principale / structure type**. Si ce nouveau format revient dans plusieurs analyses, l'ajouter à ce catalogue.
 

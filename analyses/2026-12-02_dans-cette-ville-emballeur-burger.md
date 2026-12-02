@@ -33,7 +33,7 @@ Un habitant d'une ville où tout le monde fait la fête sacrifie toutes ses soir
 
 | Champ | Valeur |
 |---|---|
-| Format / famille | **Autre** : conte en voix off à la 1re personne, style « Dans cette ville… » (adaptation française d'une tendance anglophone « In This Town Everybody Goes Out Partying », d'après les mots-clés suggérés par TikTok). Secondaire : un peu de *faux vlog* (le personnage raconte sa vie). |
+| Format / famille | **Conte de ville en voix off** (voir catalogue) : conte en voix off à la 1re personne, style « Dans cette ville… » (adaptation française d'une tendance anglophone « In This Town Everybody Goes Out Partying », d'après les mots-clés suggérés par TikTok). Secondaire : un peu de *faux vlog* (le personnage raconte sa vie). |
 | Durée | 109 s |
 | Nombre de plans | *(déduit)* ≈ 30–40, un changement d'image par phrase de narration ou presque |
 | Durée moyenne d'un plan | *(déduit)* ≈ 2,5–3,5 s |
@@ -156,4 +156,4 @@ Les mots-clés suggérés par TikTok (observés) montrent ce que les gens cherch
 
 ---
 
-**Proposition pour le catalogue :** ce format n'entre dans aucune famille existante. S'il revient dans d'autres analyses, l'ajouter à [`catalogue-formats.md`](../catalogue-formats.md) sous le nom **« Conte de ville en voix off »**.
+**Catalogue :** ce format a été ajouté à [`catalogue-formats.md`](../catalogue-formats.md) sous le nom **« Conte de ville en voix off »** (§10).
