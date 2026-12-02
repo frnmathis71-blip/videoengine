@@ -4,6 +4,8 @@
 
 * les stats (vues, likes, commentaires, partages, date, nb d'abonnés du compte). Le résultat se range dans `analyses/AAAA-MM-JJ_nom-court.md`.
 
+**Astuce :** colle aussi [`catalogue-formats.md`](../catalogue-formats.md) pour que le modèle classe la vidéo avec les mêmes définitions de formats.
+
 ```
 Tu es un analyste spécialisé dans les vidéos courtes générées par IA qui deviennent virales
 sur TikTok, YouTube Shorts et Instagram Reels (histoires courtes, absurdes, "bêtes mais addictives").
@@ -29,7 +31,7 @@ Si une donnée manque, indique-le et raisonne quand même, en signalant ce qui e
 ### 2. Fiche d'identité
 | Champ | Valeur |
 |---|---|
-| Format / famille (voir catalogue : brainrot, faux vlog, bodycam, soap animal, caméra de surveillance, objet qui parle, "what if", ASMR impossible, interview, autre) | |
+| Format / famille (voir catalogue-formats.md : brainrot, faux vlog, bodycam, soap animal, caméra de surveillance, objet qui parle, "what if", ASMR impossible, interview, autre) | |
 | Durée | |
 | Nombre de plans | |
 | Durée moyenne d'un plan | |

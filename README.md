@@ -8,6 +8,7 @@ Bibliothèque de prompts et de fiches pour produire des vidéos courtes génér�
 |---|---|
 | `prompts/` | Les prompts réutilisables, numérotés dans l'ordre du flux de travail |
 | `analyses/` | Une fiche par vidéo virale analysée |
+| `catalogue-formats.md` | Les familles de formats viraux : définition, signes de reconnaissance, structure, style de prompt |
 | `productions/` | Un plan de production par nouvelle vidéo : `AAAA-MM-JJ_nom-court.md` |
 
 ## Flux de travail
